@@ -1,0 +1,1 @@
+Esse princípio nos conduz a sempre importar de classes mais estáveis, ou seja, se **A** depende de **B** então **B** tem que ser mais estável do que **A**. Logo se **B** depende de **C** então **C** tem que ser mais estável do que **B** .
