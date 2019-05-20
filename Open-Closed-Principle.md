@@ -1,4 +1,4 @@
-o que é esse princípio ? // Responder essa pergunta
+Esse princípio nos diz que nossa classe deve ser **aberta para extensão.** Ou seja, tem que ser de fácil uso por outras classes. Mas o princípios também diz que ela deve ser **fechada para mudança.** Isso quer dizer que devemos faze-lá de alguma forma com que não voltemos nela toda hora para alterar um `if`, `else` ou qualquer coisa que seje.
 
 Veja o código abaixo:
 
